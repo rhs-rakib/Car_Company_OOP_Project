@@ -20,11 +20,11 @@
       <Button layoutX="234.0" layoutY="129.0" mnemonicParsing="false" onMouseClicked="#bookNowOMC" prefHeight="19.0" prefWidth="85.0" text="Book Now" />
        <TableView fx:id="bookingListTableView" layoutX="19.0" layoutY="206.0" prefHeight="247.0" prefWidth="587.0">
            <columns>
-               <TableColumn fx:id="bookingIdCol" prefWidth="78.0" text="Booking ID" />
-               <TableColumn fx:id="carModelCol" prefWidth="98.0" text="Car Model" />
-               <TableColumn fx:id="modelYearCol" prefWidth="99.0" text="Model Year" />
-               <TableColumn fx:id="bookingDateCol" prefWidth="111.0" text="Booking Date" />
-               <TableColumn fx:id="approvalStatusCol" prefWidth="200.0" text="Approval Status" />
+               <TableColumn fx:id="bookingIdCol" prefWidth="107.0" text="Booking ID" />
+               <TableColumn fx:id="carModelCol" prefWidth="146.0" text="Car Model" />
+               <TableColumn fx:id="modelYearCol" prefWidth="90.0" text="Model Year" />
+               <TableColumn fx:id="bookingDateCol" prefWidth="127.0" text="Booking Date" />
+               <TableColumn fx:id="approvalStatusCol" prefWidth="116.0" text="Approval Status" />
            </columns>
        </TableView>
       <Label layoutX="247.0" layoutY="183.0" text="Booking List">
