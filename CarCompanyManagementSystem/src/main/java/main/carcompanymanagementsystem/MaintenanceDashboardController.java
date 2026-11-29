@@ -1,5 +1,6 @@
 package main.carcompanymanagementsystem;
 
+import javafx.scene.control.Alert;
 import main.carcompanymanagementsystem.FairujMahmud_2431412.nonuser.MaintenanceRequest;
 import javafx.event.ActionEvent;
 import javafx.fxml.FXMLLoader;
@@ -76,6 +77,31 @@ public class MaintenanceDashboardController
             Stage currentStage = (Stage) ((Node) actionEvent.getSource()).getScene().getWindow();
             currentStage.setScene(nextScene);
             currentStage.show();
+        }
+        catch (Exception e) {
+        }
+    }
+    @javafx.fxml.FXML
+    public void orderPartButtonOnAction(ActionEvent actionEvent) {
+        MaintenanceRequest selected = requestTableView.getSelectionModel().getSelectedItem();
+        if (selected == null) {
+            Alert a = new Alert(Alert.AlertType.ERROR);
+            a.setContentText("Please select a request from the table first.");
+            a.showAndWait();
+            return;
+        }
+
+        try {
+            FXMLLoader myFxmlLoader =
+                    new FXMLLoader(HelloApplication.class.getResource("PartOrderFormView.fxml"));
+            Scene nextScene = new Scene(myFxmlLoader.load());
+            Stage nextStage = new Stage();
+            nextStage.setTitle("Order Replacement Part");
+            nextStage.setScene(nextScene);
+            nextStage.show();
+
+            PartOrderFormController nextController = myFxmlLoader.getController();
+            nextController.receiveRequestId(selected.getRequestId());
         }
         catch (Exception e) {
         }

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefHeight="320.0" prefWidth="500.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="main.carcompanymanagementsystem.PartOrderFormController">
+    <children>
+        <Label fx:id="requestLabel" layoutX="40.0" layoutY="30.0" text="Order Replacement Part" />
+        <Label layoutX="40.0" layoutY="80.0" text="Part Order ID:" />
+        <TextField fx:id="partOrderIdTextField" layoutX="180.0" layoutY="76.0" />
+        <Label layoutX="40.0" layoutY="125.0" text="Part:" />
+        <ComboBox fx:id="partComboBox" layoutX="180.0" layoutY="121.0" prefWidth="180.0" />
+        <Label layoutX="40.0" layoutY="170.0" text="Quantity:" />
+        <TextField fx:id="quantityTextField" layoutX="180.0" layoutY="166.0" />
+        <Button layoutX="180.0" layoutY="225.0" mnemonicParsing="false" onAction="#submitOrderButtonOnAction" text="Place Order" />
+    </children>
+</AnchorPane>
