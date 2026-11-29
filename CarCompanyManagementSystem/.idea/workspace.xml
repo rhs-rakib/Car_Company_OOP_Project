@@ -4,42 +4,11 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="9e2e35a9-76a5-472a-843e-869bc227695d" name="Changes" comment="Huge Commit: My contribution to the project till date. 5 Goals Per User Implemented and run successfully without any error.">
-      <change afterPath="$PROJECT_DIR$/src/main/java/main/carcompanymanagementsystem/rakib_2530696_javaFiles/AppendableObjectOutputStream.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/main/carcompanymanagementsystem/rakib_2530696_javaFiles/BookingList.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/main/carcompanymanagementsystem/rakib_2530696_javaFiles/CarOrder.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/main/carcompanymanagementsystem/rakib_2530696_javaFiles/Customer.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/main/carcompanymanagementsystem/rakib_2530696_javaFiles/InventoryCars.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/main/carcompanymanagementsystem/rakib_2530696_javaFiles/User.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/main/carcompanymanagementsystem/rakib_2530696_javaFiles/bookACarController.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/main/carcompanymanagementsystem/rakib_2530696_javaFiles/cancelCarBookingController.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/main/carcompanymanagementsystem/rakib_2530696_javaFiles/cancelCarOrderController.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/main/carcompanymanagementsystem/rakib_2530696_javaFiles/carOrderController.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/main/carcompanymanagementsystem/rakib_2530696_javaFiles/customerDashboardController.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/main/carcompanymanagementsystem/rakib_2530696_javaFiles/displayedCar.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/main/carcompanymanagementsystem/rakib_2530696_javaFiles/dummyDataGenerator.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/main/carcompanymanagementsystem/rakib_2530696_javaFiles/exploreCarsController.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/main/carcompanymanagementsystem/rakib_2530696_javaFiles/loginViewController.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/main/carcompanymanagementsystem/rakib_2530696_javaFiles/manageCarBookingsController.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/main/carcompanymanagementsystem/rakib_2530696_javaFiles/manageCarCatalogController.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/main/carcompanymanagementsystem/rakib_2530696_javaFiles/processBookingCancellationController.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/main/carcompanymanagementsystem/rakib_2530696_javaFiles/processCarOrderCancellationsController.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/main/carcompanymanagementsystem/rakib_2530696_javaFiles/processCarOrdersController.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/main/carcompanymanagementsystem/rakib_2530696_javaFiles/salesExecutive.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/main/carcompanymanagementsystem/rakib_2530696_javaFiles/salesExecutiveDashboardController.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/main/carcompanymanagementsystem/rakib_2530696_FXML/LoginView.fxml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/main/carcompanymanagementsystem/rakib_2530696_FXML/bookACar.fxml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/main/carcompanymanagementsystem/rakib_2530696_FXML/cancelCarBooking.fxml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/main/carcompanymanagementsystem/rakib_2530696_FXML/cancelCarOrder.fxml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/main/carcompanymanagementsystem/rakib_2530696_FXML/carOrder.fxml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/main/carcompanymanagementsystem/rakib_2530696_FXML/customerDashboard.fxml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/main/carcompanymanagementsystem/rakib_2530696_FXML/exploreCars.fxml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/main/carcompanymanagementsystem/rakib_2530696_FXML/manageCarBookings.fxml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/main/carcompanymanagementsystem/rakib_2530696_FXML/manageCarCatalog.fxml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/main/carcompanymanagementsystem/rakib_2530696_FXML/processBookingCancellation.fxml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/main/carcompanymanagementsystem/rakib_2530696_FXML/processCarOrderCancellations.fxml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/main/carcompanymanagementsystem/rakib_2530696_FXML/processCarOrders.fxml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/main/carcompanymanagementsystem/rakib_2530696_FXML/salesExecutiveDashboard.fxml" afterDir="false" />
+    <list default="true" id="9e2e35a9-76a5-472a-843e-869bc227695d" name="Changes" comment="small improvements">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/main/carcompanymanagementsystem/HelloApplication.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/main/carcompanymanagementsystem/HelloApplication.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/main/carcompanymanagementsystem/rakib_2530696_FXML/LoginView.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/main/carcompanymanagementsystem/rakib_2530696_FXML/LoginView.fxml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/main/carcompanymanagementsystem/rakib_2530696_FXML/bookACar.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/main/carcompanymanagementsystem/rakib_2530696_FXML/bookACar.fxml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -57,7 +26,7 @@
   <component name="Git.Settings">
     <option name="RECENT_BRANCH_BY_REPOSITORY">
       <map>
-        <entry key="$PROJECT_DIR$/.." value="main" />
+        <entry key="$PROJECT_DIR$/.." value="Rakib-Hasan-Shishir_2530696" />
       </map>
     </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
@@ -88,6 +57,9 @@
       </MavenGeneralSettings>
     </option>
   </component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="CurrentFile" />
+  </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 5
 }</component>
@@ -106,7 +78,7 @@
     &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
     &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
     &quot;SHELLCHECK.PATH&quot;: &quot;I do mind&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;Rakib-Hasan-Shishir__2530696&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
     &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
     &quot;project.structure.last.edited&quot;: &quot;Project&quot;,
     &quot;project.structure.proportion&quot;: &quot;0.0&quot;,
@@ -122,7 +94,7 @@
       <recent name="main.carcompanymanagementsystem" />
     </key>
   </component>
-  <component name="RunManager" selected="Application.Instance 1">
+  <component name="RunManager">
     <configuration name="Instance 1" type="Application" factoryName="Application">
       <option name="MAIN_CLASS_NAME" value="main.carcompanymanagementsystem.HelloApplication" />
       <module name="CarCompanyManagementSystem" />
@@ -136,6 +108,15 @@
       <method v="2">
         <option name="Make" enabled="true" />
       </method>
+    </configuration>
+    <configuration default="true" type="JetRunConfigurationType">
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="KotlinStandaloneScriptRunConfigurationType">
+      <option name="filePath" />
+      <method v="2" />
     </configuration>
     <list>
       <item itemvalue="Application.Instance 1" />
@@ -171,6 +152,7 @@
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="Pushing Initial Setup into the Main Branch" />
-    <option name="LAST_COMMIT_MESSAGE" value="Pushing Initial Setup into the Main Branch" />
+    <MESSAGE value="small improvements" />
+    <option name="LAST_COMMIT_MESSAGE" value="small improvements" />
   </component>
 </project>
