@@ -18,6 +18,6 @@
         <ComboBox fx:id="severityComboBox" layoutX="200.0" layoutY="151.0" prefWidth="150.0" />
         <Label layoutX="60.0" layoutY="195.0" text="Issue description:" />
         <TextArea fx:id="descriptionTextArea" layoutX="200.0" layoutY="191.0" prefHeight="100.0" prefWidth="300.0" />
-        <Button layoutX="200.0" layoutY="315.0" mnemonicParsing="false" onAction="#submitButtonOnAction" text="Submit Request" />
+        <Button layoutX="350.0" layoutY="315.0" mnemonicParsing="false" onAction="#viewRequestsButtonOnAction" text="View All Requests" />    <Button layoutX="200.0" layoutY="315.0" mnemonicParsing="false" onAction="#submitButtonOnAction" text="Submit Request" />
     </children>
 </AnchorPane>

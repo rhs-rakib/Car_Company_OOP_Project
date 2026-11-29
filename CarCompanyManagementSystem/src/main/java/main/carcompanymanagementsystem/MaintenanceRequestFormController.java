@@ -1,5 +1,9 @@
 package main.carcompanymanagementsystem;
 
+import javafx.fxml.FXMLLoader;
+import javafx.scene.Node;
+import javafx.scene.Scene;
+import javafx.stage.Stage;
 import main.carcompanymanagementsystem.FairujMahmud_2431412.nonuser.MaintenanceRequest;
 import main.carcompanymanagementsystem.FairujMahmud_2431412.utility.AppendableObjectOutputStream;
 import javafx.event.ActionEvent;
@@ -85,6 +89,19 @@ public class MaintenanceRequestFormController
             Alert a = new Alert(Alert.AlertType.ERROR);
             a.setContentText("Could not save. Is the Request ID a number?");
             a.showAndWait();
+        }
+    }
+    @javafx.fxml.FXML
+    public void viewRequestsButtonOnAction(ActionEvent actionEvent) {
+        try {
+            FXMLLoader myFxmlLoader =
+                    new FXMLLoader(HelloApplication.class.getResource("MaintenanceDashboardView.fxml"));
+            Scene nextScene = new Scene(myFxmlLoader.load());
+            Stage currentStage = (Stage) ((Node) actionEvent.getSource()).getScene().getWindow();
+            currentStage.setScene(nextScene);
+            currentStage.show();
+        }
+        catch (Exception e) {
         }
     }
 }
