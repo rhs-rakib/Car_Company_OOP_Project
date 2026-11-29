@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="683.0" prefWidth="625.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="main.carcompanymanagementsystem.rakib_2530696_javaFiles.processCarOrderCancellationsController">
+   <children>
+      <Label layoutX="177.0" layoutY="14.0" text="Requests for Car Order Cancellation">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Label>
+       <TableView fx:id="allOrdersTableView" layoutX="20.0" layoutY="37.0" prefHeight="212.0" prefWidth="586.0">
+           <columns>
+               <TableColumn fx:id="orderIdCol" prefWidth="73.0" text="Order ID" />
+               <TableColumn fx:id="nameCol" prefWidth="90.0" text="Name " />
+               <TableColumn fx:id="orderCarModelCol" prefWidth="85.0" text="Car Model" />
+               <TableColumn fx:id="priceCol" prefWidth="94.0" text="Price" />
+               <TableColumn fx:id="dateCol" prefWidth="99.0" text="Date" />
+               <TableColumn fx:id="statusCol1" prefWidth="144.0" text="Status" />
+           </columns>
+       </TableView>
+      <Label layoutX="20.0" layoutY="265.0" text="Select an Order fromt the List to Cancel: ">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Label>
+      <Button layoutX="325.0" layoutY="264.0" mnemonicParsing="false" onMouseClicked="#cancelOrderButtonOMC" text="Cancel Order">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Button>
+   </children>
+</AnchorPane>

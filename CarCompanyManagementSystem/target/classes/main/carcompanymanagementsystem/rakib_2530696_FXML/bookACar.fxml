@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="683.0" prefWidth="625.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="main.carcompanymanagementsystem.rakib_2530696_javaFiles.bookACarController">
+   <children>
+      <ComboBox fx:id="carCategoryComboBox" layoutX="14.0" layoutY="24.0" prefHeight="30.0" prefWidth="157.0" promptText="Select Car Category" />
+      <ComboBox fx:id="carModelComboBox" layoutX="234.0" layoutY="24.0" prefHeight="30.0" prefWidth="157.0" promptText="Select Car Model" />
+      <ComboBox fx:id="modelYearComboBox" layoutX="446.0" layoutY="24.0" prefHeight="30.0" prefWidth="157.0" promptText="Select Model Year" />
+      <ComboBox fx:id="colorComboBox" layoutX="14.0" layoutY="74.0" prefHeight="30.0" prefWidth="157.0" promptText="Select Color" />
+      <DatePicker fx:id="bookingDatePicker" layoutX="443.0" layoutY="74.0" prefHeight="30.0" prefWidth="168.0" promptText="Select Booking Date" />
+      <Button layoutX="234.0" layoutY="129.0" mnemonicParsing="false" onMouseClicked="#bookNowOMC" prefHeight="19.0" prefWidth="85.0" text="Book Now" />
+       <TableView fx:id="bookingListTableView" layoutX="19.0" layoutY="206.0" prefHeight="247.0" prefWidth="587.0">
+           <columns>
+               <TableColumn fx:id="bookingIdCol" prefWidth="107.0" text="Booking ID" />
+               <TableColumn fx:id="carModelCol" prefWidth="146.0" text="Car Model" />
+               <TableColumn fx:id="modelYearCol" prefWidth="90.0" text="Model Year" />
+               <TableColumn fx:id="bookingDateCol" prefWidth="127.0" text="Booking Date" />
+               <TableColumn fx:id="approvalStatusCol" prefWidth="116.0" text="Approval Status" />
+           </columns>
+       </TableView>
+      <Label layoutX="247.0" layoutY="183.0" text="Booking List">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Label>
+      <TextField fx:id="bookingIdTF" layoutX="260.0" layoutY="77.0" />
+      <Label layoutX="191.0" layoutY="81.0" text="Booking ID:" />
+   </children>
+</AnchorPane>
