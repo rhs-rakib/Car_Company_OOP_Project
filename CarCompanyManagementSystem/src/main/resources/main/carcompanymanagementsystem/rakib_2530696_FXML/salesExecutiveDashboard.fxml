@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.shape.Line?>
+
+<AnchorPane prefHeight="702.0" prefWidth="849.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="main.carcompanymanagementsystem.rakib_2530696_javaFiles.salesExecutiveDashboardController">
+    <children>
+        <Button layoutX="6.0" layoutY="55.0" mnemonicParsing="false" onMouseClicked="#manageCarCatalogOMC" text="Manage Car Catalog" />
+        <Button layoutX="6.0" layoutY="105.0" mnemonicParsing="false" onMouseClicked="#manageTestDriveOMC" text="Manage Test Drive Bookings" />
+        <Button layoutX="7.0" layoutY="154.0" mnemonicParsing="false" onMouseClicked="#manageCarBookingsOMC" text="Manage Car Bookings" />
+        <Button layoutX="9.0" layoutY="293.0" mnemonicParsing="false" onMouseClicked="#processModifyOMC" text="Process Modification Requests" />
+        <Button layoutX="8.0" layoutY="248.0" mnemonicParsing="false" onMouseClicked="#processCarOrderOMC" text="Process Car Orders" />
+        <Button layoutX="9.0" layoutY="339.0" mnemonicParsing="false" onMouseClicked="#processOrderCancelOMC" text="Process Order Cancellations" />
+        <Button layoutX="10.0" layoutY="388.0" mnemonicParsing="false" onMouseClicked="#updateOrderStatusOMC" text="Update Order Status" />
+        <Button layoutX="8.0" layoutY="202.0" mnemonicParsing="false" onMouseClicked="#processBookingCancellationOMC" text="Process Booking Cancellations" />
+      <AnchorPane fx:id="partialPane" layoutX="217.0" layoutY="9.0" prefHeight="683.0" prefWidth="625.0" />
+      <Line endX="-100.0" endY="512.0" layoutX="306.0" layoutY="190.0" startX="-100.0" startY="-190.0" />
+    </children>
+</AnchorPane>
