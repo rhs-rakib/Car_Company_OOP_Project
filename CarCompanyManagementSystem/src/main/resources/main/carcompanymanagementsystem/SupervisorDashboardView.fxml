@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefHeight="450.0" prefWidth="700.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="main.carcompanymanagementsystem.SupervisorDashboardController">
+    <children>
+        <Label layoutX="30.0" layoutY="20.0" text="Production Line Supervisor Dashboard - Vehicles on the Line" />
+        <TableView fx:id="buildTableView" layoutX="30.0" layoutY="55.0" prefHeight="300.0" prefWidth="640.0">
+            <columns>
+                <TableColumn fx:id="buildIdTableColumn" prefWidth="80.0" text="Build ID" />
+                <TableColumn fx:id="orderIdTableColumn" prefWidth="80.0" text="Order ID" />
+                <TableColumn fx:id="typeTableColumn" prefWidth="100.0" text="Vehicle Type" />
+                <TableColumn fx:id="lineTableColumn" prefWidth="120.0" text="Line" />
+                <TableColumn fx:id="stageTableColumn" prefWidth="120.0" text="Current Stage" />
+                <TableColumn fx:id="dateTableColumn" prefWidth="120.0" text="Date Assigned" />
+            </columns>
+        </TableView>
+        <Button layoutX="30.0" layoutY="375.0" mnemonicParsing="false" onAction="#backButtonOnAction" text="Back to Form" />
+        <Button layoutX="310.0" layoutY="375.0" mnemonicParsing="false" onAction="#viewSummaryButtonOnAction" text="View Production Summary" />    <Button layoutX="150.0" layoutY="375.0" mnemonicParsing="false" onAction="#moveStageButtonOnAction" text="Move to Next Stage" />
+    </children>
+</AnchorPane>
