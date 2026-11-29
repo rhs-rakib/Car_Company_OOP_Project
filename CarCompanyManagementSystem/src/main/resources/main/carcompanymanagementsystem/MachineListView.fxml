@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefHeight="450.0" prefWidth="750.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="main.carcompanymanagementsystem.MachineListController">
+    <children>
+        <Label layoutX="30.0" layoutY="20.0" text="Machines - Maintenance Status" />
+        <TableView fx:id="machineTableView" layoutX="30.0" layoutY="55.0" prefHeight="300.0" prefWidth="690.0">
+            <columns>
+                <TableColumn fx:id="idTableColumn" prefWidth="70.0" text="ID" />
+                <TableColumn fx:id="typeTableColumn" prefWidth="110.0" text="Type" />
+                <TableColumn fx:id="statusTableColumn" prefWidth="110.0" text="Status" />
+                <TableColumn fx:id="lastTableColumn" prefWidth="110.0" text="Last Maintenance" />
+                <TableColumn fx:id="daysTableColumn" prefWidth="90.0" text="Days Since" />
+                <TableColumn fx:id="intervalTableColumn" prefWidth="80.0" text="Interval" />
+                <TableColumn fx:id="flagTableColumn" prefWidth="110.0" text="Maintenance" />
+            </columns>
+        </TableView>
+        <Button layoutX="30.0" layoutY="375.0" mnemonicParsing="false" onAction="#backButtonOnAction" text="Back" />
+        <Button layoutX="100.0" layoutY="375.0" mnemonicParsing="false" onAction="#runDiagnosticsButtonOnAction" text="Run Diagnostics" />
+        <Button layoutX="240.0" layoutY="375.0" mnemonicParsing="false" onAction="#outOfServiceButtonOnAction" text="Mark Out of Service" />
+        <Button layoutX="400.0" layoutY="375.0" mnemonicParsing="false" onAction="#backInServiceButtonOnAction" text="Mark Back in Service" />
+    </children>
+</AnchorPane>

@@ -104,4 +104,17 @@ public class MaintenanceRequestFormController
         catch (Exception e) {
         }
     }
+    @javafx.fxml.FXML
+    public void viewMachinesButtonOnAction(ActionEvent actionEvent) {
+        try {
+            FXMLLoader myFxmlLoader =
+                    new FXMLLoader(HelloApplication.class.getResource("MachineListView.fxml"));
+            Scene nextScene = new Scene(myFxmlLoader.load());
+            Stage currentStage = (Stage) ((Node) actionEvent.getSource()).getScene().getWindow();
+            currentStage.setScene(nextScene);
+            currentStage.show();
+        }
+        catch (Exception e) {
+        }
+    }
 }

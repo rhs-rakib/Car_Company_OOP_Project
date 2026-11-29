@@ -1,5 +1,8 @@
 package main.carcompanymanagementsystem;
 
+import main.carcompanymanagementsystem.FairujMahmud_2431412.nonuser.ConveyorMotor;
+import main.carcompanymanagementsystem.FairujMahmud_2431412.nonuser.PaintSprayer;
+import main.carcompanymanagementsystem.FairujMahmud_2431412.nonuser.WeldingRobot;
 import main.carcompanymanagementsystem.FairujMahmud_2431412.MaintenanceTechnician.MaintenanceTechnician;
 import main.carcompanymanagementsystem.FairujMahmud_2431412.ProductionLineSupervisor.ProductionLineSupervisor;
 import javafx.application.Application;
@@ -17,6 +20,7 @@ public class HelloApplication extends Application {
     @Override
     public void start(Stage stage) throws IOException {
         createSampleUsers();
+        createSampleMachines();
 
         FXMLLoader fxmlLoader = new FXMLLoader(HelloApplication.class.getResource("LoginView.fxml"));
         Scene scene = new Scene(fxmlLoader.load());
@@ -57,5 +61,19 @@ public class HelloApplication extends Application {
 
     public static void main(String[] args) {
         launch();
+    }
+    private void createSampleMachines() {
+        try {
+            File f = new File("Machine.bin");
+            if (!f.exists()) {
+                ObjectOutputStream oos = new ObjectOutputStream(new FileOutputStream(f));
+                oos.writeObject(new WeldingRobot("WR-01", LocalDate.now().minusDays(35)));
+                oos.writeObject(new PaintSprayer("PS-01", LocalDate.now().minusDays(5)));
+                oos.writeObject(new ConveyorMotor("CM-01", LocalDate.now().minusDays(58)));
+                oos.close();
+            }
+        }
+        catch (Exception e) {
+        }
     }
 }
