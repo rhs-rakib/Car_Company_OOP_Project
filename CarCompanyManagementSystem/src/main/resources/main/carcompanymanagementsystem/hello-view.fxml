@@ -1,16 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
-
-<?import javafx.geometry.Insets?>
-<?import javafx.scene.control.Label?>
 <?import javafx.scene.layout.VBox?>
-
+<?import javafx.scene.control.Label?>
 <?import javafx.scene.control.Button?>
-<VBox alignment="CENTER" spacing="20.0" xmlns:fx="http://javafx.com/fxml"
-      fx:controller="main.carcompanymanagementsystem.HelloController">
-  <padding>
-    <Insets bottom="20.0" left="20.0" right="20.0" top="20.0"/>
-  </padding>
+<?import javafx.geometry.Insets?>
 
-  <Label fx:id="welcomeText"/>
-  <Button text="Hello!" onAction="#onHelloButtonClick"/>
+<VBox alignment="CENTER" spacing="18" xmlns:fx="http://javafx.com/fxml"
+      fx:controller="main.carcompanymanagementsystem.HelloController"
+      prefWidth="420" prefHeight="320"
+      style="-fx-background-color: #f4f6f7;">
+    <padding>
+        <Insets bottom="40" left="40" right="40" top="40"/>
+    </padding>
+
+    <Label text="Car Company Management System"
+           style="-fx-font-size: 20px; -fx-font-weight: bold;"/>
+    <Label text="Toyota Manufacturing - Login Portal"
+           style="-fx-font-size: 13px; -fx-text-fill: #555;"/>
+
+    <Button text="Admin Manager" onAction="#openAdminDashboard"
+            prefWidth="260" prefHeight="40"
+            style="-fx-font-size: 14px;"/>
+
+    <Button text="Delivery Manager" onAction="#openDeliveryDashboard"
+            prefWidth="260" prefHeight="40"
+            style="-fx-font-size: 14px;"/>
 </VBox>
